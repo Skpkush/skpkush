@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="204" viewBox="0 0 800 204" role="img" aria-label="Can you learn sql with nothing installed? 500 SQL challenges that run in the browser, from a first SELECT to recursive CTEs.">
+<title>Can you learn sql with nothing installed? 500 SQL challenges that run in the browser, from a first SELECT to recursive CTEs.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.mu{fill:#59636E}.ac{fill:#C2500A}.gx,.gy{transform-box:fill-box;animation:gx .9s cubic-bezier(.2,.8,.2,1) both}.gx{transform-origin:0 50%}.gy{transform-origin:50% 0;animation-name:gy}@keyframes gx{from{transform:scaleX(0)}}@keyframes gy{from{transform:scaleY(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="0" y="0" width="800" height="1" fill="#D1D9E0"/>
+<rect x="0" y="0" width="44" height="3" fill="#C2500A"/>
+<text class="m" x="0" y="32" font-size="12.5" letter-spacing="1"><tspan class="ac" font-weight="700">06</tspan><tspan class="mu" dx="10">CAN YOU LEARN SQL WITH NOTHING INSTALLED?</tspan></text>
+<text class="m mu" x="800" y="32" font-size="12.5" letter-spacing="1" text-anchor="end">FREE FOR STUDENTS</text>
+<text x="-2" y="118" font-size="80" font-weight="800" letter-spacing="-2.5">500</text>
+<text x="1" y="150" font-size="17">SQL challenges that run in the browser,</text><text x="1" y="174" font-size="17">from a first SELECT to recursive CTEs.</text>
+<rect x="452.5" y="50.5" width="347" height="150" rx="8" fill="#F6F8FA" stroke="#D1D9E0"/>
+<text class="m" x="472" y="82" font-size="13.5"><tspan fill="#C2500A" font-weight="700">SELECT</tspan> track, COUNT(*) AS n</text><text class="m" x="472" y="105" font-size="13.5"><tspan fill="#C2500A" font-weight="700">FROM</tspan> challenges</text><text class="m" x="472" y="128" font-size="13.5"><tspan fill="#C2500A" font-weight="700">GROUP BY</tspan> track;</text>
+<rect x="453" y="154" width="346" height="1" fill="#D1D9E0"/>
+<path d="M472 177l4.5 4.5 8.5-9.5" stroke="#1A7F37" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m mu" x="494" y="182" font-size="12.5">output matches, ran in your browser</text>
+</svg>

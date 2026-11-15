@@ -1,214 +1,218 @@
-<div align="center">
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Sumit Kumar Prajapat, Data Analyst and BI Developer. One headline number, not a wall of charts. Open to Data Analyst and BI roles.">
+</picture></p>
 
-<img src="assets/hero.svg" width="100%" alt="Sumit Kumar Prajapat — Data Analyst · BI Developer · PL-300 Certified"/>
+<p>
+  <a href="mailto:sumitkprajapat29@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-light.svg" height="38" alt="Email me"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/sumit-k-prajapat/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+  &nbsp;
+  <a href="https://skpkush.github.io/Sumitkprajapat/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-light.svg" height="38" alt="Portfolio"></picture></a>
+</p>
 
-<br/><br/>
+I take data the whole way: ingestion, Azure pipelines, SQL star schemas, Power BI reports and ML models. Every report I build opens with one quantified headline, and the rest of the page is the evidence for it.
 
+Before I analysed insurance and investment products I spent 2+ years in BFSI selling and servicing them. Today I freelance as a Data Analyst with **Finonus Capital**. B.Com graduate, certified by Microsoft (PL-300, AZ-900, DP-900) and AWS.
 
-<a href="https://www.linkedin.com/in/sumit-k-prajapat/"><img src="https://img.shields.io/badge/LinkedIn-connect-3FB950?style=flat-square&labelColor=0D1117&logo=linkedin&logoColor=3FB950"/></a>
-&nbsp;<a href="mailto:sumitkprajapat29@gmail.com"><img src="https://img.shields.io/badge/Email-sumitkprajapat29@gmail.com-E0B341?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=E0B341"/></a>
-&nbsp;<a href="https://skpkush.github.io/Sumitkprajapat/"><img src="https://img.shields.io/badge/Portfolio-live-58A6FF?style=flat-square&labelColor=0D1117&logo=github&logoColor=58A6FF"/></a>
+**Domains:** Retail & FMCG, Finance & Insurance, Healthcare, E-Commerce &nbsp;·&nbsp; **Open to:** Data Analyst, BI Developer, Power BI Developer
 
-</div>
+## Six questions, six answers
 
-<br/>
+Each project starts from a business question and ends on one number. Open any of them for the method and the report pages.
 
-```sql
-sumit_prajapat=# SELECT * FROM about WHERE honest = true;
-```
+<br>
 
-I take data the whole way: **ingestion → Azure pipelines → SQL star schemas → Power BI dashboards → ML models** — and I lead every dashboard with **one quantified headline**, not a wall of charts.
+<a href="https://github.com/Skpkush/grocery-retail-analytics"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-01-grocery-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-01-grocery-light.svg">
+  <img src="assets/finding-01-grocery-light.svg" width="100%" alt="Does promo spend change behaviour? 50.6% of 2,046 scored coupon redemptions went to households that were already buying the product (95% CI 48.5 to 52.8%).">
+</picture></a>
 
-**2+ years inside BFSI** selling and servicing insurance products *before* analyzing them — now a freelance Data Analyst with **Finonus Capital**. B.Com graduate, **Microsoft (PL-300 · AZ-900 · DP-900) and AWS certified**.
+**[Grocery Retail Analytics](https://github.com/Skpkush/grocery-retail-analytics)** · latest build · [live app](https://grocery-retail-analytics-gej2xcqxwhwypm7lvjhher.streamlit.app/)<br>
+<sub>`dbt` `DuckDB` `SQL` `Python` `statsmodels` `Power BI` `DAX` `Streamlit` `GitHub Actions`</sub>
 
-> `-- The kind of analyst who measures e-commerce retention on customer_unique_id — the real person —`
-> `-- and flags a dataset cut-off artifact before anyone misreads it as a downturn.`
-> `-- and says "the data can't prove this campaign worked" when a placebo test fails.`
+<details>
+<summary>Method, findings and report pages</summary>
+<br>
 
-**Domains** <kbd>Retail & FMCG</kbd> <kbd>Finance & Insurance</kbd> <kbd>Healthcare</kbd> <kbd>E-Commerce</kbd> &nbsp;·&nbsp; **Seeking** <kbd>Data Analyst</kbd> <kbd>BI Developer</kbd> <kbd>Power BI Developer</kbd>
+1.46M real transactions from 2,469 households. A dbt project on DuckDB with 28 models (staging, intermediate, marts), 102 data tests and 6 unit tests, incremental fact tables and CI on every push. On top of it: 13 SQL analyses, difference-in-differences with placebo tests, a 5-page Power BI report (45 DAX measures) and a Streamlit app with a cite-or-refuse "ask the data" assistant.
 
-<img src="assets/divider.svg" width="100%"/>
+- The top 10% of households drive **34.2%** of sales, and 318 lapsing regulars still hold **13.4%**
+- Display plus mailer is linked to **225%** higher sales, but the placebo checks failed, so the recommendation is a **10% random holdout** rather than a claimed win
+- Every table was checked row by row against the old pipeline during the move to dbt, and the SQL-vs-DAX reconciliation (**58 of 58** checks now match) caught **3 DAX bugs**
 
-```sql
-sumit_prajapat=# EXPLAIN ANALYZE how_i_ship;
-```
+<a href="https://github.com/Skpkush/grocery-retail-analytics"><img src="https://raw.githubusercontent.com/Skpkush/grocery-retail-analytics/main/docs/images/powerbi_1_executive_overview.png" width="49%" alt="Power BI executive overview page"></a> <a href="https://github.com/Skpkush/grocery-retail-analytics"><img src="https://raw.githubusercontent.com/Skpkush/grocery-retail-analytics/main/docs/images/dbt_lineage.png" width="49%" alt="dbt lineage graph from sources to the Power BI report"></a>
 
-<div align="center">
-<img src="assets/pipeline.svg" width="100%" alt="EXPLAIN ANALYZE how_i_ship: raw_data → azure_blob → data_factory → postgresql star schema → power_bi + ml → decisions, with quality gates: grain checks, null audits, dedup, reconcile to source, artifact-vs-signal test"/>
-</div>
+</details>
 
-<img src="assets/divider.svg" width="100%"/>
+<br>
 
-```sql
-sumit_prajapat=# SELECT project, headline_metric
-sumit_prajapat-# FROM   featured_work
-sumit_prajapat-# ORDER  BY impact DESC;
-```
+<a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-02-fraud-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-02-fraud-light.svg">
+  <img src="assets/finding-02-fraud-light.svg" width="100%" alt="Where does the fraud concentrate? Providers in the top billing quartile are flagged for fraud at 34.02%, against 0.15% in the bottom quartile: 226 times the rate.">
+</picture></a>
 
-| `#`  | `project`                             | `headline_metric`                                  |
-| :--- | :------------------------------------ | :------------------------------------------------- |
-| `01` | Grocery Retail Analytics `NEW`        | dbt · 1.46M transactions → **50.6% of coupons go to habitual buyers** |
-| `02` | Healthcare Insurance Claims Analytics | 558,211 claims → **226× fraud concentration**      |
-| `03` | Mutual Fund Analytics Platform        | 9.7M daily NAVs → **5-fund moderate-risk shortlist** |
-| `04` | Olist E-Commerce Analytics            | 112,650 records → **~97% one-time buyers** exposed |
-| `05` | Customer Segmentation Engine          | RFM + 3 models · **Silhouette 0.52** · live app    |
-| `06` | Queryscratch                          | **500 SQL questions** · in-browser SQL sandbox     |
+**[Healthcare Provider Fraud Detection](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics)**<br>
+<sub>`Azure Data Factory` `PostgreSQL` `Python` `scikit-learn` `Power BI` `DAX`</sub>
 
-`(6 rows)`
+<details>
+<summary>Method, findings and report pages</summary>
+<br>
 
-```sql
-sumit_prajapat=# \x on   -- expanded display: full detail per project
-```
+558,211 Medicare claims across 5,410 providers. Azure Blob to Data Factory to a 9-table PostgreSQL warehouse (2.43M rows), a scikit-learn fraud model (AUC 0.9573, 90.1% fraud recall) and a 4-page Power BI report with provider drill-through.
+
+- Audit list: the top **50** providers (0.9%) cover **35.3%** of flagged dollars, and all 50 are flagged
+- **$295.7M** sits with the 506 flagged providers
+- Threshold tuning lifted XGBoost recall from **65%** to **93%**, at the cost of a larger review queue
+- **96%** of high-velocity providers (more than 10 claims a day) are fraud-flagged
+- Fraud providers file 9+ diagnosis codes **1.66×** as often, a sign of diagnosis stuffing
+
+<a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><img src="https://raw.githubusercontent.com/Skpkush/Healthcare-Insurance-Claims-Analytics/v2-real-data/dashboard/Executive%20command%20center.png" width="49%" alt="Power BI executive overview page"></a> <a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><img src="https://raw.githubusercontent.com/Skpkush/Healthcare-Insurance-Claims-Analytics/v2-real-data/dashboard/Fraud%20Dectection.png" width="49%" alt="Power BI fraud detection page"></a>
+
+</details>
+
+<br>
+
+<a href="https://github.com/Skpkush/mf-analytics-platform"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-03-funds-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-03-funds-light.svg">
+  <img src="assets/finding-03-funds-light.svg" width="100%" alt="Which 5 funds suit a moderate-risk client? 179 funds screened to a 5-fund shortlist whose average worst fall was 3.62%, against 4.83% for category peers, across 11 test windows.">
+</picture></a>
+
+**[Mutual Fund Analytics Platform](https://github.com/Skpkush/mf-analytics-platform)** · [live app](https://mf-analytics-platform-nmndaxxuzmzhckvswpue3h.streamlit.app/)<br>
+<sub>`Azure Data Factory` `Azure SQL` `Python` `Prophet` `Power BI` `Streamlit`</sub>
+
+<details>
+<summary>Method, findings and report pages</summary>
+<br>
+
+9.7M daily NAVs across 8,620 live schemes. Yahoo Finance and AMFI data land in Azure Blob, move through Data Factory into an Azure SQL star schema, then into a Python risk suite, a 4-page Power BI report and a live Streamlit app.
+
+- Tested out of sample, the shortlist's return matched its peers (**9.6% vs 9.5%**). The edge is smaller falls, not higher returns: a shallower worst fall in **11 of 11** overlapping windows
+- **Trend exploration, not forecasting:** Prophet lost to a no-change baseline at 30, 60 and 90 days, so it is only used to describe trends
+- Every number in the project comes from **one generated file**, and a test fails if the README drifts from it
+
+<a href="https://github.com/Skpkush/mf-analytics-platform"><img src="https://raw.githubusercontent.com/Skpkush/mf-analytics-platform/main/docs/screenshots/page1_executive.png" width="49%" alt="Power BI executive overview page"></a> <a href="https://github.com/Skpkush/mf-analytics-platform"><img src="https://raw.githubusercontent.com/Skpkush/mf-analytics-platform/main/docs/screenshots/page4_risk.png" width="49%" alt="Power BI risk and volatility page"></a>
+
+</details>
+
+<br>
+
+<a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-04-olist-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-04-olist-light.svg">
+  <img src="assets/finding-04-olist-light.svg" width="100%" alt="Why don't buyers come back? About 97% of 96,096 real customers bought once and never ordered again.">
+</picture></a>
+
+**[Olist E-Commerce Analytics](https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard)**<br>
+<sub>`Azure Data Factory` `PostgreSQL` `SQL` `Power BI` `DAX` `Power Query`</sub>
+
+<details>
+<summary>Method, findings and report pages</summary>
+<br>
+
+112,650 sales records. Eight raw tables land in Azure Blob, move through Data Factory into an Azure PostgreSQL star schema (4 dimensions, 1 fact), and feed a 3-page Power BI report with 40+ DAX measures, a decomposition tree, key influencers and a what-if price simulation.
+
+- Retention is measured on `customer_unique_id`, the real person. Olist issues a fresh `customer_id` per order, so counting that column would show 0% repeat customers
+- São Paulo drives **38.3%** of revenue, and **health_beauty** leads at R$1.4M
+- On-time delivery is **91.88%**, but the remote state of AP waits **28 days** against a 21-day average
+
+<a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><img src="https://raw.githubusercontent.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard/main/Images/page1_sales_intelligence.png" width="49%" alt="Power BI sales intelligence page"></a> <a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><img src="https://raw.githubusercontent.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard/main/Images/page3_delivery_operations.png" width="49%" alt="Power BI delivery and operations page"></a>
+
+</details>
+
+<br>
+
+<a href="https://github.com/Skpkush/Customer-Segmentation"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-05-segments-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-05-segments-light.svg">
+  <img src="assets/finding-05-segments-light.svg" width="100%" alt="Who is worth keeping? About 40% of revenue comes from Champions, the top 15% of customers.">
+</picture></a>
+
+**[Customer Segmentation Engine](https://github.com/Skpkush/Customer-Segmentation)** · [live app](https://customer-segmentation-g4vjra3jvttxstxguxhnff.streamlit.app/)<br>
+<sub>`Python` `Pandas` `scikit-learn` `PCA` `Streamlit`</sub>
+
+<details>
+<summary>Method, findings and charts</summary>
+<br>
+
+About 541K UCI Online Retail transactions: cleaning, RFM scoring, then K-Means, Hierarchical and DBSCAN benchmarked head to head, followed by PCA, CLV and cohort analysis in an interactive Streamlit app.
+
+- K-Means (K=4) beat Hierarchical and DBSCAN on compact, explainable clusters, with a silhouette score of **0.52**
+- Champions are worth **8×** the lifetime value of lost customers
+- Cohorts lose **70%+** of customers by month 3, which is the window to act
+- The "At Risk" and "Cannot Lose Them" segments hold **£127K** of recoverable revenue
+
+<a href="https://github.com/Skpkush/Customer-Segmentation"><img src="https://raw.githubusercontent.com/Skpkush/Customer-Segmentation/main/images/rfm_segments.png" width="49%" alt="Customer count and revenue by RFM segment"></a> <a href="https://github.com/Skpkush/Customer-Segmentation"><img src="https://raw.githubusercontent.com/Skpkush/Customer-Segmentation/main/images/cluster_2d_scatter.png" width="49%" alt="K-Means cluster scatter plots"></a>
+
+</details>
+
+<br>
+
+<a href="https://www.queryscratch.com/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finding-06-queryscratch-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/finding-06-queryscratch-light.svg">
+  <img src="assets/finding-06-queryscratch-light.svg" width="100%" alt="Can you learn SQL with nothing installed? 500 SQL challenges that run in the browser, from a first SELECT to recursive CTEs.">
+</picture></a>
+
+**[QueryScratch](https://www.queryscratch.com/)** · learn SQL by doing, live at [queryscratch.com](https://www.queryscratch.com/)<br>
+<sub>`SQL` `sql.js` `WebAssembly` `Supabase` `JavaScript`</sub>
+
+<details>
+<summary>How it works, with a screenshot</summary>
+<br>
+
+A free SQL learning platform with 500 hand-written challenges. Queries run client-side on sql.js (WebAssembly) and are checked against the exact expected output.
+
+- No server round trip and nothing to install: every query runs **inside the browser**
+- Learn, playground, mock-interview and practice tracks, from **beginner to expert**
+- Streaks and per-user progress on **Supabase** auth
+
+<a href="https://www.queryscratch.com/"><img src="assets/queryscratch.png" width="100%" alt="QueryScratch home page"></a>
+
+</details>
+
+## How I work
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg">
+  <img src="assets/pipeline-light.svg" width="100%" alt="Source, land in Azure Blob, transform with Data Factory or dbt, model as a star schema, analyse in Power BI and Python, decide on one headline number. Checked at every hop: grain checks, null audits, dedup, reconcile to source, artifact-vs-signal test.">
+</picture></p>
+
+What I check before I trust a number:
+
+- **The grain.** Olist retention only makes sense on `customer_unique_id`. Counted on the per-order `customer_id`, repeat customers come out at 0%.
+- **Artifact or signal.** A dataset cut-off looks exactly like a downturn. I flag it before anyone reads it as one.
+- **Whether the data can prove it.** When the placebo tests failed on the grocery campaigns, the finding became "the data can't show this worked", with a holdout design that would.
+- **Whether the model beats doing nothing.** Prophet lost to a no-change baseline on fund NAVs, so it describes trends and forecasts nothing.
+- **Whether two tools agree.** On the grocery report, reconciling DAX against SQL caught 3 DAX bugs before anyone saw them.
+
+## Toolkit
 
 <table>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/Skpkush/grocery-retail-analytics"><code>[01]</code> Grocery Retail Analytics</a> &nbsp;<sub><code>★ latest build</code></sub></h3>
-      <p><b>1.46M real transactions · 2,469 households · does promo spend actually change behaviour?</b></p>
-      <p><a href="https://github.com/Skpkush/grocery-retail-analytics"><img src="https://raw.githubusercontent.com/Skpkush/grocery-retail-analytics/main/docs/images/powerbi_1_executive_overview.png" width="49%" alt="Power BI Executive Overview"/></a> <a href="https://github.com/Skpkush/grocery-retail-analytics"><img src="https://raw.githubusercontent.com/Skpkush/grocery-retail-analytics/main/docs/images/dbt_lineage.png" width="49%" alt="dbt lineage graph from sources to the Power BI report"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>1.46M</b><br/><sub>transactions</sub></td>
-          <td align="center" width="25%"><b>50.6%</b><br/><sub>habitual coupons</sub></td>
-          <td align="center" width="25%"><b>102</b><br/><sub>dbt data tests</sub></td>
-          <td align="center" width="25%"><b>58/58</b><br/><sub>DAX = SQL</sub></td>
-        </tr>
-      </table>
-      <p><sub>dbt project on DuckDB: 28 models (staging → intermediate → marts), 102 data tests + 6 unit tests, incremental fact tables and CI on every push → 13 SQL analyses → difference-in-differences with placebo tests → 5-page Power BI report (45 DAX measures) + Streamlit app with a cite-or-refuse “ask the data” assistant.</sub></p>
-      <ul><li>Top 10% of households drive <b>34.2%</b> of sales; 318 lapsing regulars hold <b>13.4%</b></li><li>Display + mailer linked to <b>225%</b> higher sales; placebo checks failed → recommended a <b>10% random holdout</b></li><li>Moved to dbt with every table checked row by row against the old pipeline; SQL-vs-DAX reconciliation caught <b>3 DAX bugs</b></li></ul>
-      <p><kbd>dbt</kbd> <kbd>DuckDB</kbd> <kbd>SQL</kbd> <kbd>Python</kbd> <kbd>statsmodels</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Streamlit</kbd> <kbd>GitHub Actions</kbd></p>
-      <p><a href="https://github.com/Skpkush/grocery-retail-analytics"><code>→ view repo</code></a> &nbsp; <a href="https://grocery-retail-analytics-gej2xcqxwhwypm7lvjhher.streamlit.app/"><code>🟢 live</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><code>[02]</code> Healthcare Provider Fraud Detection</a></h3>
-      <p><b>558,211 Medicare claims · 5,410 providers · where does the fraud concentrate?</b></p>
-      <p><a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><img src="https://raw.githubusercontent.com/Skpkush/Healthcare-Insurance-Claims-Analytics/v2-real-data/dashboard/Executive%20command%20center.png" width="49%" alt="Power BI Executive Overview"/></a> <a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><img src="https://raw.githubusercontent.com/Skpkush/Healthcare-Insurance-Claims-Analytics/v2-real-data/dashboard/Fraud%20Dectection.png" width="49%" alt="Power BI Fraud Detection page"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>558K</b><br/><sub>claims</sub></td>
-          <td align="center" width="25%"><b>226×</b><br/><sub>fraud concentration</sub></td>
-          <td align="center" width="25%"><b>90.1%</b><br/><sub>fraud recall</sub></td>
-          <td align="center" width="25%"><b>$295.7M</b><br/><sub>at 506 flagged providers</sub></td>
-        </tr>
-      </table>
-      <p><sub>Azure Blob → Data Factory → PostgreSQL 9-table warehouse (2.43M rows) → scikit-learn fraud model (AUC 0.9573) → 4-page Power BI report with provider drill-through.</sub></p>
-      <ul><li>Top billing quartile: <b>34.02%</b> fraud rate vs <b>0.15%</b> in the bottom quartile</li><li>Audit list: top <b>50</b> providers (0.9%) cover <b>35.3%</b> of flagged dollars, and all 50 are flagged</li><li>Threshold tuning lifted XGBoost recall from <b>65%</b> to <b>93%</b>, at the cost of a larger review queue</li><li><b>96%</b> of high-velocity providers (&gt;10 claims/day) are fraud-flagged</li><li>Fraud providers file 9+ diagnosis codes <b>1.66×</b> as often — diagnosis stuffing</li></ul>
-      <p><kbd>Azure ADF</kbd> <kbd>PostgreSQL</kbd> <kbd>Python</kbd> <kbd>scikit-learn</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd></p>
-      <p><a href="https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics"><code>→ view repo</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/Skpkush/mf-analytics-platform"><code>[03]</code> Mutual Fund Analytics Platform</a></h3>
-      <p><b>9.7M daily NAVs · 8,620 live schemes · which 5 funds suit a moderate-risk client?</b></p>
-      <p><a href="https://github.com/Skpkush/mf-analytics-platform"><img src="https://raw.githubusercontent.com/Skpkush/mf-analytics-platform/main/docs/screenshots/page1_executive.png" width="49%" alt="Power BI Executive Overview"/></a> <a href="https://github.com/Skpkush/mf-analytics-platform"><img src="https://raw.githubusercontent.com/Skpkush/mf-analytics-platform/main/docs/screenshots/page4_risk.png" width="49%" alt="Power BI Risk & Volatility page"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>8,620</b><br/><sub>live schemes</sub></td>
-          <td align="center" width="25%"><b>9.7M</b><br/><sub>daily NAV rows</sub></td>
-          <td align="center" width="25%"><b>179 → 5</b><br/><sub>funds shortlisted</sub></td>
-          <td align="center" width="25%"><b>−3.6%</b><br/><sub>worst fall vs −4.8% for peers</sub></td>
-        </tr>
-      </table>
-      <p><sub>Yahoo Finance + AMFI → Azure Blob → Data Factory → Azure SQL star schema → risk suite in Python → 4-page Power BI report and a live Streamlit app.</sub></p>
-      <ul><li>Tested the 5-fund shortlist out of sample: return matched peers (<b>9.6% vs 9.5%</b>), with a shallower worst fall in <b>11 of 11</b> overlapping windows</li><li><b>Trend exploration, not forecasting:</b> Prophet lost to a no-change baseline at 30, 60 and 90 days, so it only describes trends</li><li>Every project number comes from <b>one generated file</b>, and a test fails if the README drifts from it</li></ul>
-      <p><kbd>Azure ADF</kbd> <kbd>Azure SQL</kbd> <kbd>Python</kbd> <kbd>Prophet</kbd> <kbd>Power BI</kbd> <kbd>Streamlit</kbd></p>
-      <p><a href="https://github.com/Skpkush/mf-analytics-platform"><code>→ view repo</code></a> &nbsp; <a href="https://mf-analytics-platform-nmndaxxuzmzhckvswpue3h.streamlit.app/"><code>🟢 live</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><code>[04]</code> Olist E-Commerce Analytics</a></h3>
-      <p><b>112,650 sales records · 96,096 real customers · why don't buyers come back?</b></p>
-      <p><a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><img src="https://raw.githubusercontent.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard/main/Images/page1_sales_intelligence.png" width="49%" alt="Power BI Sales Intelligence page"/></a> <a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><img src="https://raw.githubusercontent.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard/main/Images/page3_delivery_operations.png" width="49%" alt="Power BI Delivery & Operations page"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>112,650</b><br/><sub>sales records</sub></td>
-          <td align="center" width="25%"><b>~97%</b><br/><sub>one-time buyers</sub></td>
-          <td align="center" width="25%"><b>91.88%</b><br/><sub>on-time delivery</sub></td>
-          <td align="center" width="25%"><b>40+</b><br/><sub>DAX measures</sub></td>
-        </tr>
-      </table>
-      <p><sub>8 raw tables → Azure Blob → Data Factory → Azure PostgreSQL star schema (4 dims + 1 fact) → 3-page Power BI report with decomposition tree, key influencers and what-if price simulation.</sub></p>
-      <ul><li>Retention measured on <b>customer_unique_id</b> — only ~3% of real customers ever reorder</li><li>São Paulo drives <b>38.3%</b> of revenue; <b>health_beauty</b> leads at R$1.4M</li><li>Remote AP state waits <b>28 days</b> vs a 21-day average delivery</li></ul>
-      <p><kbd>Azure ADF</kbd> <kbd>PostgreSQL</kbd> <kbd>SQL</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd></p>
-      <p><a href="https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard"><code>→ view repo</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/Skpkush/Customer-Segmentation"><code>[05]</code> Customer Segmentation Engine</a></h3>
-      <p><b>~541K retail transactions · RFM + 3 clustering models · who is worth keeping?</b></p>
-      <p><a href="https://github.com/Skpkush/Customer-Segmentation"><img src="https://raw.githubusercontent.com/Skpkush/Customer-Segmentation/main/images/rfm_segments.png" width="49%" alt="Customer count and revenue by RFM segment"/></a> <a href="https://github.com/Skpkush/Customer-Segmentation"><img src="https://raw.githubusercontent.com/Skpkush/Customer-Segmentation/main/images/cluster_2d_scatter.png" width="49%" alt="K-Means cluster scatter plots"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>541K</b><br/><sub>transactions</sub></td>
-          <td align="center" width="25%"><b>0.52</b><br/><sub>silhouette score</sub></td>
-          <td align="center" width="25%"><b>~40%</b><br/><sub>revenue from top 15%</sub></td>
-          <td align="center" width="25%"><b>£127K</b><br/><sub>recoverable revenue</sub></td>
-        </tr>
-      </table>
-      <p><sub>UCI Online Retail data → cleaning → RFM scoring → K-Means vs Hierarchical vs DBSCAN benchmarked head-to-head → PCA, CLV and cohort analysis → interactive Streamlit app.</sub></p>
-      <ul><li>Champions are <b>8×</b> the lifetime value of lost customers</li><li>Cohorts lose <b>70%+</b> of customers by month 3 — the window to act</li><li>K-Means (K=4) beat Hierarchical and DBSCAN on <b>compact, explainable</b> clusters</li></ul>
-      <p><kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>scikit-learn</kbd> <kbd>PCA</kbd> <kbd>Streamlit</kbd></p>
-      <p><a href="https://github.com/Skpkush/Customer-Segmentation"><code>→ view repo</code></a> &nbsp; <a href="https://customer-segmentation-g4vjra3jvttxstxguxhnff.streamlit.app/"><code>🟢 live</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://www.queryscratch.com/"><code>[06]</code> QueryScratch — Learn SQL by Doing</a></h3>
-      <p><b>500 SQL challenges · runs in the browser · free for students</b></p>
-      <p><a href="https://www.queryscratch.com/"><img src="assets/queryscratch.png" width="100%" alt="QueryScratch home page"/></a></p>
-      <table>
-        <tr>
-          <td align="center" width="25%"><b>500</b><br/><sub>SQL challenges</sub></td>
-          <td align="center" width="25%"><b>0</b><br/><sub>installs needed</sub></td>
-          <td align="center" width="25%"><b>WASM</b><br/><sub>in-browser engine</sub></td>
-          <td align="center" width="25%"><b>Free</b><br/><sub>for students</sub></td>
-        </tr>
-      </table>
-      <p><sub>A free SQL learning platform: hand-crafted challenges from a first SELECT to recursive CTEs, with real queries run client-side via sql.js / WebAssembly and instant exact-output feedback.</sub></p>
-      <ul><li>No server round-trip — every query runs <b>inside the browser</b></li><li>Learn, playground, mock-interview and practice tracks, <b>beginner → expert</b></li><li>Streaks and per-user progress on <b>Supabase</b> auth</li></ul>
-      <p><kbd>SQL</kbd> <kbd>sql.js</kbd> <kbd>WebAssembly</kbd> <kbd>Supabase</kbd> <kbd>JavaScript</kbd></p>
-      <p><a href="https://www.queryscratch.com/"><code>🟢 live</code></a></p>
-    </td>
-  </tr>
+  <tr><td><b>Business intelligence</b></td><td><code>Power BI</code> <code>DAX</code> <code>Power Query</code> <code>Excel</code></td></tr>
+  <tr><td><b>Data engineering</b></td><td><code>SQL</code> <code>dbt</code> <code>PostgreSQL</code> <code>DuckDB</code> <code>Azure Data Factory</code> <code>Star schema</code> <code>ETL</code></td></tr>
+  <tr><td><b>Python and ML</b></td><td><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>scikit-learn</code> <code>statsmodels</code> <code>Prophet</code> <code>Streamlit</code></td></tr>
+  <tr><td><b>Cloud and ops</b></td><td><code>Microsoft Azure</code> <code>AWS</code> <code>Git</code> <code>GitHub Actions</code> <code>Jupyter</code></td></tr>
 </table>
 
-<img src="assets/divider.svg" width="100%"/>
+## Certifications
 
-```sql
-sumit_prajapat=# SELECT category, tools FROM toolkit GROUP BY category;
-```
+| Credential | Issuer |
+| :--- | :--- |
+| **[PL-300 · Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)** | Microsoft |
+| [AZ-900 · Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) | Microsoft |
+| [DP-900 · Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) | Microsoft |
+| [Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | AWS |
+| [Investment Foundations](https://www.cfainstitute.org/en/programs/investment-foundations) | CFA Institute |
+| [SQL certificate](https://www.hackerrank.com/certificates/) | HackerRank |
 
-| `category`         | `tools`                                                                                                     |
-| :----------------- | :---------------------------------------------------------------------------------------------------------- |
-| `business_intel`   | <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Excel</kbd>                                    |
-| `data_engineering` | <kbd>SQL</kbd> <kbd>dbt</kbd> <kbd>PostgreSQL</kbd> <kbd>DuckDB</kbd> <kbd>Azure Data Factory</kbd> <kbd>Star Schema</kbd> <kbd>ETL</kbd>      |
-| `python_ml`        | <kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>scikit-learn</kbd> <kbd>statsmodels</kbd> <kbd>Prophet</kbd> <kbd>Streamlit</kbd> |
-| `cloud_and_ops`    | <kbd>Microsoft Azure</kbd> <kbd>AWS</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Jupyter</kbd>                                   |
+---
 
-<img src="assets/divider.svg" width="100%"/>
+Open to Data Analyst and BI Developer roles. [sumitkprajapat29@gmail.com](mailto:sumitkprajapat29@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sumit-k-prajapat/) · [Portfolio](https://skpkush.github.io/Sumitkprajapat/)
 
-```sql
-sumit_prajapat=# SELECT * FROM certifications WHERE verified = true;
-```
-
-| `credential`                    | `issuer`      | `status`                                                                                                     |
-| :------------------------------ | :------------ | :------------------------------------------------------------------------------------------------------------ |
-| ★ **PL-300** · Power BI Data Analyst Associate | Microsoft     | [`→ verify`](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)             |
-| **AZ-900** · Azure Fundamentals              | Microsoft     | [`→ verify`](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)                 |
-| **DP-900** · Azure Data Fundamentals         | Microsoft     | [`→ verify`](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)            |
-| **Cloud Practitioner**                       | AWS           | [`→ verify`](https://aws.amazon.com/certification/certified-cloud-practitioner/)                               |
-| **Investment Foundations**                   | CFA Institute | [`→ verify`](https://www.cfainstitute.org/en/programs/investment-foundations)                                  |
-| **SQL Certified**                            | HackerRank    | [`→ verify`](https://www.hackerrank.com/certificates/)                                                         |
-
-<img src="assets/divider.svg" width="100%"/>
-
-<div align="center">
-
-<img src="assets/footer.svg" width="100%" alt="COMMIT; — open to Data Analyst and BI Developer roles — sumitkprajapat29@gmail.com"/>
-
-</div>
+<sub>The graphics on this page are generated by <a href="scripts/build_assets.py"><code>scripts/build_assets.py</code></a>, in a light and a dark version.</sub>

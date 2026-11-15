@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="204" viewBox="0 0 800 204" role="img" aria-label="Which 5 funds suit a moderate-risk client? 179 → 5 funds, screened to a shortlist that fell less than its peers in 11 of 11 test windows.">
+<title>Which 5 funds suit a moderate-risk client? 179 → 5 funds, screened to a shortlist that fell less than its peers in 11 of 11 test windows.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#F0F6FC}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.mu{fill:#9198A1}.ac{fill:#F2A83B}.gx,.gy{transform-box:fill-box;animation:gx .9s cubic-bezier(.2,.8,.2,1) both}.gx{transform-origin:0 50%}.gy{transform-origin:50% 0;animation-name:gy}@keyframes gx{from{transform:scaleX(0)}}@keyframes gy{from{transform:scaleY(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="0" y="0" width="800" height="1" fill="#3D444D"/>
+<rect x="0" y="0" width="44" height="3" fill="#F2A83B"/>
+<text class="m" x="0" y="32" font-size="12.5" letter-spacing="1"><tspan class="ac" font-weight="700">03</tspan><tspan class="mu" dx="10">WHICH 5 FUNDS SUIT A MODERATE-RISK CLIENT?</tspan></text>
+<text class="m mu" x="800" y="32" font-size="12.5" letter-spacing="1" text-anchor="end">9.7M DAILY NAVS</text>
+<text x="-2" y="118" font-size="80" font-weight="800" letter-spacing="-2.5">179 → 5</text>
+<text x="1" y="150" font-size="17">funds, screened to a shortlist that fell less</text><text x="1" y="174" font-size="17">than its peers in 11 of 11 test windows.</text>
+<text class="m mu" x="452" y="62" font-size="12" letter-spacing="1">AVERAGE WORST FALL, 11 TEST WINDOWS</text>
+<text x="542.0" y="90" font-size="14" font-weight="600" text-anchor="middle">5-fund shortlist</text>
+<text class="mu" x="710.0" y="90" font-size="14" text-anchor="middle">Category peers</text>
+<rect x="452" y="99" width="348" height="1.5" fill="#9198A1"/>
+<rect class="gy" x="492" y="100" width="100" height="65.2" rx="2" fill="#F2A83B"/>
+<rect class="gy" x="660" y="100" width="100" height="86.9" rx="2" fill="#48505A"/>
+<text x="542.0" y="154.2" font-size="15" font-weight="700" text-anchor="middle" style="fill:#0D1117">−3.62%</text>
+<text x="710.0" y="175.9" font-size="15" font-weight="700" text-anchor="middle">−4.83%</text>
+</svg>

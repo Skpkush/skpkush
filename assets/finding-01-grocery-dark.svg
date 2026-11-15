@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="204" viewBox="0 0 800 204" role="img" aria-label="Does promo spend change behaviour? 50.6% of coupon redemptions went to households that were already buying the product.">
+<title>Does promo spend change behaviour? 50.6% of coupon redemptions went to households that were already buying the product.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#F0F6FC}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.mu{fill:#9198A1}.ac{fill:#F2A83B}.gx,.gy{transform-box:fill-box;animation:gx .9s cubic-bezier(.2,.8,.2,1) both}.gx{transform-origin:0 50%}.gy{transform-origin:50% 0;animation-name:gy}@keyframes gx{from{transform:scaleX(0)}}@keyframes gy{from{transform:scaleY(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="0" y="0" width="800" height="1" fill="#3D444D"/>
+<rect x="0" y="0" width="44" height="3" fill="#F2A83B"/>
+<text class="m" x="0" y="32" font-size="12.5" letter-spacing="1"><tspan class="ac" font-weight="700">01</tspan><tspan class="mu" dx="10">DOES PROMO SPEND CHANGE BEHAVIOUR?</tspan></text>
+<text class="m mu" x="800" y="32" font-size="12.5" letter-spacing="1" text-anchor="end">1.46M TRANSACTIONS</text>
+<text x="-2" y="118" font-size="80" font-weight="800" letter-spacing="-2.5">50.6%</text>
+<text x="1" y="150" font-size="17">of coupon redemptions went to households</text><text x="1" y="174" font-size="17">that were already buying the product.</text>
+<text class="m mu" x="452" y="62" font-size="12" letter-spacing="1">2,046 SCORED COUPON REDEMPTIONS</text>
+<rect x="452" y="96" width="175.1" height="34" rx="2" fill="#F2A83B"/>
+<rect x="629.1" y="96" width="170.9" height="34" rx="2" fill="#48505A"/>
+<path d="M620.8 80v8M635.7 80v8M620.8 84H635.7" stroke="#F0F6FC" stroke-width="1.5" fill="none"/>
+<text class="m mu" x="643.7" y="88" font-size="11.5">95% CI 48.5 to 52.8%</text>
+<text x="452" y="152" font-size="14" font-weight="600">Already buying it</text>
+<text class="mu" x="800" y="152" font-size="14" text-anchor="end">Not a recent buyer</text>
+<text class="mu" x="452" y="172" font-size="13">50.6%</text>
+<text class="mu" x="800" y="172" font-size="13" text-anchor="end">49.4%</text>
+</svg>
