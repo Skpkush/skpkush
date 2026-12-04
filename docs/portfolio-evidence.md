@@ -46,4 +46,4 @@ The project documents ADF copy activities, a PostgreSQL star schema and Power BI
 
 ## Credentials and contact
 
-DP-600 is recorded as passed based on Sumit's confirmation. Microsoft Learn links describe the credentials and exams. PL-300, AZ-900 and DP-900 were already listed in the profile. LinkedIn, portfolio and email are carried over from the existing README. The portfolio source repository is reachable on GitHub; the deployed portfolio page and LinkedIn profile could not be independently verified during this review. Email deliverability was not tested.
+DP-600 is recorded as passed based on Sumit's confirmation. Microsoft Learn links describe the credentials and exams. PL-300, AZ-900 and DP-900 were already listed in the profile. LinkedIn, portfolio and email are carried over from the existing README. The deployed portfolio page returned HTTP 200 and lists the same LinkedIn URL. LinkedIn blocked direct automated verification. The portfolio also lists PL-300, AZ-900 and DP-900. Public issuer records for this individual were unavailable. Email deliverability was not tested.

@@ -1,130 +1,120 @@
-![Sumit Kumar Prajapat · Analytics & Business Intelligence · Analytics Engineering](assets/hero.svg)
+![Sumit Kumar Prajapat · Analytics & Business Intelligence · Analytics Engineering](assets/branding/hero.svg)
 
-**Transforming raw data into tested data models, reliable business metrics, and actionable decisions.**
+# Sumit Kumar Prajapat
 
-[LinkedIn](https://www.linkedin.com/in/sumit-k-prajapat/) · [Portfolio](https://skpkush.github.io/Sumitkprajapat/) · [Email](mailto:sumitkprajapat29@gmail.com) · [QueryScratch](https://www.queryscratch.com/)
+**Engineering reliable data. Delivering meaningful intelligence.**
+
+[Selected work](#selected-work) · [Technical ecosystem](#technical-ecosystem) · [Credentials](#certifications-and-exams) · [Connect](#connect)
 
 ## About me
 
-I build analytics from source to report: Azure ingestion pipelines, SQL and dimensional models, incremental dbt transformations, and Power BI reporting with DAX. I use Python for statistical analysis and model evaluation, and use data tests, lineage, CI and SQL-to-DAX reconciliation to check that results are reproducible. My portfolio spans retail promotions, financial risk, healthcare claims and e-commerce retention. My background in BFSI informs how I approach insurance and investment data.
+I build SQL models and Power BI reports for decisions about promotions, provider audits and investment risk. My work starts with a business question and follows it through Azure ingestion, dimensional modelling and statistical analysis. Before I recommend action, I check the measure against its source and ask whether the evidence supports the decision.
 
-I passed **Microsoft Exam DP-600** and am open to Data Analyst, Power BI Developer, BI Analyst, Business Intelligence Developer and Analytics Engineer roles.
+## Portfolio in numbers
 
-## Portfolio at a glance
+![Scale and testing across my portfolio projects](assets/metrics/portfolio-metrics.svg)
 
-![1.46M+ grocery transaction lines, 20.9M+ promotion records, 9.7M+ usable daily NAV records, 558K+ healthcare claims, 102 dbt data tests, 58 Power BI–SQL checks and 631 SQL practice questions.](assets/portfolio-metrics.svg)
+The projects cover **1.46M+ grocery transaction lines**, **20.9M+ promotion records**, **9.7M+ daily mutual fund NAV records** and **558K+ healthcare claims**. The grocery warehouse has **102 dbt data tests** and **58 SQL-to-Power BI reconciliation checks**. QueryScratch offers **631 SQL practice questions**. [Metric definitions and sources](docs/portfolio-evidence.md)
 
-[Metric definitions, project sources and limitations](docs/portfolio-evidence.md)
+## Selected work
 
-## Featured projects
+### 01 · Grocery Retail Analytics · Flagship
 
-### Grocery Retail Analytics
+[![Grocery Retail Analytics · Executive overview report](assets/projects/grocery-retail.svg)](https://github.com/Skpkush/grocery-retail-analytics)
 
-[![50.6% of scored redemptions came from prior buyers](assets/project-cards/grocery.svg)](https://github.com/Skpkush/grocery-retail-analytics)
+**Do coupons reach households that would have bought anyway?** I modelled 1,469,307 transaction lines in DuckDB using incremental dbt facts and dimensional marts. Python placebo tests weakened the case for a campaign effect. Of 2,046 scored coupon redemptions, 50.6% came from households that had already bought the product. I’d test excluding recent buyers with a randomized holdout before changing the mailing list.
 
-**Can coupon targeting generate incremental sales?**
+The warehouse has **102 dbt data tests and six unit tests**. Independent SQL calculations matched **58 of 58 Power BI values**. [Read the reconciliation report](https://github.com/Skpkush/grocery-retail-analytics/blob/main/reports/reconciliation.md)
 
-- **Architecture** · dbt + DuckDB → incremental facts → dimensional marts → Power BI and Python
-- **Evidence** · 102 dbt data tests, 6 unit tests and 58 of 58 Power BI–SQL checks matched.
-- **Finding** · 50.6% of 2,046 scored redemptions came from prior buyers. The campaign placebo checks failed, so a randomized holdout is the next step.
+[Explore the project](https://github.com/Skpkush/grocery-retail-analytics)
 
-[View repository](https://github.com/Skpkush/grocery-retail-analytics) · [Power BI–SQL reconciliation](https://github.com/Skpkush/grocery-retail-analytics/blob/main/reports/reconciliation.md)
+### 02 · Healthcare Insurance Claims Analytics
 
-### Healthcare Insurance Claims Analytics
+[![Healthcare Insurance Claims Analytics · Operations report](assets/projects/healthcare.svg)](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics)
 
-[![35.3% of flagged reimbursement in the top 50](assets/project-cards/healthcare.svg)](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics)
+**Which 50 provider files deserve the first audit slots?** Azure Data Factory loaded claims into PostgreSQL, where provider-level features fed a scikit-learn model and Power BI report. Across 558,211 claims and 5,410 providers, the top 50 files accounted for 35.3% of reimbursements to flagged providers. That measures exposure for an audit team to investigate.
 
-**Which provider files should a team with 50 audit slots review first?**
+[Explore the project](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics)
 
-- **Architecture** · Azure Blob → Data Factory → PostgreSQL feature views → scikit-learn → Power BI
-- **Evidence** · 558,211 claims across 5,410 providers. Logistic regression scored 0.9573 ROC AUC on held-out providers.
-- **Finding** · The top 50 providers covered 35.3% of flagged reimbursement. The ranking supports audit triage, and the amounts represent gross exposure.
+### 03 · Mutual Fund Analytics Platform
 
-[View repository](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics)
+[![Mutual Fund Analytics Platform · Risk and volatility report](assets/projects/mutual-funds.svg)](https://github.com/Skpkush/mf-analytics-platform)
 
-### Mutual Fund Analytics Platform
+**Can a moderate-risk shortlist reduce drawdowns?** An Azure Data Factory pipeline and Azure SQL star schema feed Python risk screens, Power BI and Streamlit. Across 9,706,307 usable daily NAV records, the historical screen narrowed 179 funds to five. In 11 overlapping walk-forward windows, the shortlist’s average maximum drawdown was 3.62% versus 4.83% for peers, with similar returns.
 
-[![3.62% average maximum drawdown versus 4.83% for peers](assets/project-cards/funds.svg)](https://github.com/Skpkush/mf-analytics-platform)
+[Explore the project](https://github.com/Skpkush/mf-analytics-platform)
 
-**Which funds fit a moderate-risk screen?**
+### 04 · QueryScratch
 
-- **Architecture** · AMFI and market data → Azure Blob and Data Factory → Python and Azure SQL → Power BI and Streamlit
-- **Evidence** · 9,706,307 usable daily NAV records and 11 overlapping walk-forward windows.
-- **Finding** · The shortlist averaged 3.62% maximum drawdown versus 4.83% for peers, with similar returns. These are historical backtest results.
+[![QueryScratch · SQL learning platform](assets/projects/queryscratch.svg)](https://www.queryscratch.com/)
 
-[View repository](https://github.com/Skpkush/mf-analytics-platform)
+**How can someone practice SQL on a real engine before installing a database?** QueryScratch runs SQLite and PostgreSQL in the browser. Its 631-question catalogue includes 463 hands-on queries. Learners can change a query and compare the resulting rows with the expected output where provided.
 
-### QueryScratch
+[Open QueryScratch](https://www.queryscratch.com/)
 
-[![631 SQL practice questions on the live site](assets/project-cards/queryscratch.svg)](https://www.queryscratch.com/)
+### 05 · BI Copilot
 
-**How can learners practice SQL and check their work without installing a database?**
+[![BI Copilot · Chat and source citations](assets/projects/bi-copilot.svg)](https://github.com/Skpkush/bi-copilot)
 
-- **Architecture** · Browser SQLite and PostgreSQL engines → practice datasets → result checking
-- **Evidence** · 631 publicly listed questions, including 463 hands-on queries. Exercises with expected results provide automatic feedback.
-- **Finding** · Learners can practice against tables in their browser and check the result as they work.
+**Did margin really fall by 8%?** BI Copilot compares document claims with SQL results from a shared metric layer. On 490 synthetic orders, product gross margin rose from 55.3% to 56.5%. Freight costs were missing, so the broader margin claim needed carrier invoices. Read-only SQL validation, citations and an offline CI evaluation gate make the answer inspectable.
 
-[View repository](https://www.queryscratch.com/)
+[Explore the project](https://github.com/Skpkush/bi-copilot)
 
-### BI Copilot
+### 06 · Olist E-Commerce Analytics
 
-[![29.2% of demo revenue from the top 10% of customers](assets/project-cards/copilot.svg)](https://github.com/Skpkush/bi-copilot)
+[![Olist E-Commerce Analytics · Sales intelligence report](assets/projects/olist.svg)](https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard)
 
-**How can teams answer routine KPI questions with consistent definitions and traceable results?**
+**How many buyers actually return?** An Azure pipeline loads eight source tables into PostgreSQL for dimensional modelling and Power BI reporting. Measuring retention on the stable buyer ID reveals that about 97% of 96,096 unique customers ordered once. Using the per-order ID would hide repeat purchases entirely.
 
-- **Architecture** · CSV → SQLite → semantic metrics → read-only SQL and cited answers → audit log
-- **Evidence** · Offline CI runs pytest and a golden-set evaluation with a 90% minimum score. The demo uses 490 synthetic orders.
-- **Finding** · On the demo dataset, the top 10% of customers account for 29.2% of revenue. The shared definition lets analysts reproduce the answer.
+[Explore the project](https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard)
 
-[View repository](https://github.com/Skpkush/bi-copilot)
+## Technical ecosystem
 
-### Olist E-Commerce Analytics
-
-[![~97% of unique buyers ordered once](assets/project-cards/olist.svg)](https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard)
-
-**Where should an e-commerce team focus retention and delivery analysis?**
-
-- **Architecture** · Azure Blob → Data Factory → PostgreSQL star schema → Power BI and DAX
-- **Evidence** · Eight source tables feed a star schema and a three-page Power BI report. SQL analysis uses the unique buyer grain.
-- **Finding** · About 97% of 96,096 unique buyers ordered once. Counting per-order customer IDs would mask repeat purchases.
-
-[View repository](https://github.com/Skpkush/Olist-E-Commerce-Analytics-Dashboard)
-
-## Technical capabilities
-
-![Tools by layer, from Azure Data Factory and source files through SQL warehouses, dbt and Python transformations, statistical analysis, Power BI and engineering checks.](assets/skills-architecture.svg)
+![Six layers of demonstrated skills from ingestion to reliability](assets/architecture/technical-ecosystem.svg)
 
 <details>
-<summary>Read the toolkit as text</summary>
+<summary>Explore the tools by layer</summary>
 
-- **Sources & ingestion** · Azure Data Factory · APIs · CSV
-- **Storage & warehousing** · PostgreSQL · Azure SQL · DuckDB
-- **Transformation & modelling** · SQL · dbt · Python · dimensional modelling
-- **Analytics & statistics** · pandas · NumPy · SciPy · statsmodels · scikit-learn
-- **Business intelligence** · Power BI · DAX · Power Query · Streamlit
-- **Engineering & reliability** · Git · GitHub Actions · pytest · dbt tests · lineage
+- **Data ingestion** · Azure Data Factory, APIs and CSV extracts.
+- **Data storage** · PostgreSQL, Azure SQL and DuckDB.
+- **Data transformation** · SQL, Python, dbt and dimensional modelling.
+- **Analytics and statistics** · pandas, NumPy, statsmodels and scikit-learn.
+- **Business intelligence** · Power BI, DAX, Power Query and Streamlit.
+- **Engineering and reliability** · Git, GitHub Actions, pytest, data quality checks and dbt tests.
 
 </details>
 
-## Analytics engineering architecture
+## How I engineer data
 
-![Sources → ingestion → data storage → staging → intermediate transforms → analytics marts → semantic models → business intelligence. Data testing, governance, lineage and CI support the pipeline.](assets/analytics-architecture.svg)
+![Raw data → ingestion → storage → transformation → analytics marts → semantic layer → business intelligence](assets/architecture/data-architecture.svg)
 
-This is the reference flow behind my portfolio. Grocery Retail Analytics shows how staged source data becomes tested marts, then how Power BI measures are reconciled against independent DuckDB SQL.
+In the grocery project, dbt rebuilds whole trading days to preserve the grain of each sales line. Lineage traces each report measure back to the source, fixture tests run in CI, and independent SQL checks reconcile DAX results. In BI Copilot, shared definitions and a query audit log make governance visible at the point where someone asks a question.
 
-## Currently developing
+## Certifications and exams
 
-- **Microsoft Fabric** · Hands-on lakehouse and semantic model projects following DP-600.
-- **Azure Databricks, Delta Lake and Unity Catalog** · Incremental lakehouse processing and governed access.
-- **Enterprise Power BI Service and production monitoring** · Deployment, refresh monitoring and incident triage.
+| Microsoft exam | Credential area |
+| --- | --- |
+| **DP-600 · Passed** | [Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/) |
+| PL-300 | [Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) |
+| AZ-900 | [Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) |
+| DP-900 | [Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) |
 
-## Microsoft certifications and exams
+## Inside QueryScratch
 
-- **[DP-600 · Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)** · Exam passed
-- [PL-300 · Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)
-- [AZ-900 · Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
-- [DP-900 · Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)
+I built QueryScratch as an independent SQL learning platform. Start with a dataset in the playground, write a query, then move into a structured practice track or one of five timed mock interviews. SQLite and PostgreSQL run directly in the browser. On exercises with an expected result, the platform checks the returned rows automatically.
 
-## Contact
+[Try the playground](https://www.queryscratch.com/playground) · [Browse the platform](https://www.queryscratch.com/)
 
-For analytics and BI opportunities, reach me through [LinkedIn](https://www.linkedin.com/in/sumit-k-prajapat/) · [Portfolio](https://skpkush.github.io/Sumitkprajapat/) · [Email](mailto:sumitkprajapat29@gmail.com) · [QueryScratch](https://www.queryscratch.com/).
+## Current development
+
+| Focus | What I’m working toward |
+| --- | --- |
+| Microsoft Fabric | Build a lakehouse and publish a semantic model after passing DP-600. |
+| Azure Databricks, Delta Lake and Unity Catalog | Implement incremental ingestion and govern table access. |
+| Enterprise Power BI and production observability | Practice deployment, refresh monitoring and incident diagnosis. |
+
+## Connect
+
+![Let's turn complex data into reliable, actionable intelligence.](assets/branding/footer.svg)
+
+I’m open to analytics engineering, data analyst and Power BI roles. [Email me](mailto:sumitkprajapat29@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sumit-k-prajapat/) · [Professional portfolio](https://skpkush.github.io/Sumitkprajapat/) · [GitHub repositories](https://github.com/Skpkush?tab=repositories) · [QueryScratch](https://www.queryscratch.com/)
