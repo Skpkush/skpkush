@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="425" viewBox="0 0 640 425" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio at a glance</title>
+  <desc id="desc">1.46M+ Grocery transaction lines. 20.9M+ Promotion records. 9.7M+ Usable daily NAV records. 558K+ Healthcare claims. 102 dbt data tests. 58 Power BI–SQL checks. 631 SQL practice questions</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#30465e" stroke-opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="423" rx="19" fill="#0c1728" stroke="#30465e"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="20" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="41" y="58" fill="#66e4fa" font-size="36" font-weight="720">1.46M+</text><text x="41" y="88" fill="#b8cada" font-size="21" font-weight="600">Grocery transaction lines</text>
+    <rect x="326" y="20" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="343" y="58" fill="#66e4fa" font-size="36" font-weight="720">20.9M+</text><text x="343" y="88" fill="#b8cada" font-size="21" font-weight="600">Promotion records</text>
+    <rect x="24" y="120" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="41" y="158" fill="#66e4fa" font-size="36" font-weight="720">9.7M+</text><text x="41" y="188" fill="#b8cada" font-size="21" font-weight="600">Usable daily NAV records</text>
+    <rect x="326" y="120" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="343" y="158" fill="#66e4fa" font-size="36" font-weight="720">558K+</text><text x="343" y="188" fill="#b8cada" font-size="21" font-weight="600">Healthcare claims</text>
+    <rect x="24" y="220" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="41" y="258" fill="#78efbe" font-size="36" font-weight="720">102</text><text x="41" y="288" fill="#b8cada" font-size="21" font-weight="600">dbt data tests</text>
+    <rect x="326" y="220" width="290" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="343" y="258" fill="#78efbe" font-size="36" font-weight="720">58</text><text x="343" y="288" fill="#b8cada" font-size="21" font-weight="600">Power BI–SQL checks</text>
+    <rect x="24" y="320" width="592" height="88" rx="12" fill="#14243a" stroke="#30465e"/><text x="41" y="358" fill="#78efbe" font-size="36" font-weight="720">631</text><text x="41" y="388" fill="#b8cada" font-size="21" font-weight="600">SQL practice questions</text>
+  </g>
+</svg>

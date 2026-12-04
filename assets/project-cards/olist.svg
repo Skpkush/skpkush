@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="149" viewBox="0 0 640 149" role="img" aria-labelledby="title desc">
+  <title id="title">Olist E-Commerce Analytics</title>
+  <desc id="desc">~97% of unique buyers ordered once. Customer and delivery analytics.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#30465e" stroke-opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="147" rx="19" fill="#0c1728" stroke="#30465e"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <rect x="445" y="2" width="171" height="144" fill="url(#grid)"/>
+    <path d="M27 29L48 29" stroke="#78efbe" stroke-width="2"/>
+    <text x="58" y="36" fill="#66e4fa" font-size="22" font-weight="640">Customer and delivery analytics</text>
+    <text x="25" y="89" fill="#f2f7fe" font-size="49" font-weight="730">~97%</text>
+    <text x="27" y="124" fill="#b8cada" font-size="24" font-weight="550">of unique buyers ordered once</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306" role="img" aria-labelledby="title desc">
+  <title id="title">Sumit Kumar Prajapat</title>
+  <desc id="desc">Analytics &amp; Business Intelligence | Analytics Engineering. Raw data flows through transformation and data models to business decisions.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#30465e" stroke-opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="304" rx="19" fill="#0c1728" stroke="#30465e"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <rect x="420" y="2" width="194" height="200" fill="url(#grid)"/>
+    <path d="M436 151l34-13 31 9 36-33 42 10 32-30" fill="none" stroke="#66e4fa" stroke-width="2" opacity=".45"/>
+    <circle cx="611" cy="94" r="5" fill="#78efbe"/>
+    <text x="26" y="73" fill="#f2f7fe" font-size="46" font-weight="720">Sumit Kumar Prajapat</text>
+    <text x="28" y="120" fill="#66e4fa" font-size="28" font-weight="650">Analytics &amp; Business Intelligence</text>
+    <text x="28" y="155" fill="#66e4fa" font-size="28" font-weight="650">Analytics Engineering</text>
+    <path d="M28 182L612 182" stroke="#30465e" stroke-width="2"/>
+    <rect x="28" y="211" width="132" height="69" rx="12" fill="#14243a" stroke="#30465e"/><text x="40" y="254" fill="#f2f7fe" font-size="21" font-weight="650">Raw data</text><text x="163" y="253" fill="#78efbe" font-size="25" font-weight="700">›</text>
+    <rect x="178" y="211" width="132" height="69" rx="12" fill="#14243a" stroke="#30465e"/><text x="190" y="254" fill="#f2f7fe" font-size="21" font-weight="650">Transform</text><text x="313" y="253" fill="#78efbe" font-size="25" font-weight="700">›</text>
+    <rect x="328" y="211" width="132" height="69" rx="12" fill="#14243a" stroke="#30465e"/><text x="340" y="238" fill="#f2f7fe" font-size="21" font-weight="650">Data</text><text x="340" y="263" fill="#f2f7fe" font-size="21" font-weight="650">models</text><text x="463" y="253" fill="#78efbe" font-size="25" font-weight="700">›</text>
+    <rect x="478" y="211" width="132" height="69" rx="12" fill="#14243a" stroke="#30465e"/><text x="490" y="238" fill="#f2f7fe" font-size="21" font-weight="650">Business</text><text x="490" y="263" fill="#f2f7fe" font-size="21" font-weight="650">decisions</text>
+  </g>
+</svg>

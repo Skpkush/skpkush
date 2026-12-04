@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="444" viewBox="0 0 640 444" role="img" aria-labelledby="title desc">
+  <title id="title">Analytics engineering architecture</title>
+  <desc id="desc">Sources → Ingestion → Data storage → Staging → Intermediate transforms → Analytics marts → Semantic models → Business intelligence. Supporting processes: data testing, governance, lineage and continuous integration.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#30465e" stroke-opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="442" rx="19" fill="#0c1728" stroke="#30465e"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <rect x="26" y="22" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="39" y="57" fill="#f2f7fe" font-size="22" font-weight="650">Sources</text><text x="157" y="96" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="26" y="97" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="39" y="132" fill="#f2f7fe" font-size="22" font-weight="650">Ingestion</text><text x="157" y="171" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="26" y="172" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="39" y="207" fill="#f2f7fe" font-size="22" font-weight="650">Data storage</text><text x="157" y="246" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="26" y="247" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="39" y="282" fill="#f2f7fe" font-size="22" font-weight="650">Staging</text>
+    <rect x="335" y="22" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="348" y="57" fill="#f2f7fe" font-size="22" font-weight="650">Intermediate transforms</text><text x="466" y="96" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="335" y="97" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="348" y="132" fill="#f2f7fe" font-size="22" font-weight="650">Analytics marts</text><text x="466" y="171" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="335" y="172" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="348" y="207" fill="#f2f7fe" font-size="22" font-weight="650">Semantic models</text><text x="466" y="246" fill="#66e4fa" font-size="22" font-weight="700">↓</text>
+    <rect x="335" y="247" width="279" height="54" rx="12" fill="#14243a" stroke="#30465e"/><text x="348" y="282" fill="#f2f7fe" font-size="22" font-weight="650">Business intelligence</text>
+    <path d="M305 274h13V49h13m-6-5 6 5-6 5" fill="none" stroke="#66e4fa" stroke-width="2"/>
+    <path d="M26 331L614 331" stroke="#30465e" stroke-width="2"/>
+    <text x="27" y="373" fill="#78efbe" font-size="25" font-weight="650">Data testing  ·  Governance</text>
+    <text x="27" y="409" fill="#78efbe" font-size="25" font-weight="650">Lineage  ·  Continuous integration</text>
+  </g>
+</svg>
