@@ -4,11 +4,43 @@
 
 **Engineering reliable data. Delivering meaningful intelligence.**
 
-[Selected work](#selected-work) · [Technical ecosystem](#technical-ecosystem) · [Credentials](#certifications-and-exams) · [Connect](#connect)
+[Recruiter evidence](#recruiter-quick-review--evidence-by-role) · [Selected work](#selected-work) · [Technical ecosystem](#technical-ecosystem) · [Credentials](#certifications-and-exams) · [Connect](#connect)
 
 ## About me
 
 I build SQL models and Power BI reports for decisions about promotions, provider audits and investment risk. My work starts with a business question and follows it through Azure ingestion, dimensional modelling and statistical analysis. Before I recommend action, I check the measure against its source and ask whether the evidence supports the decision.
+
+## Recruiter quick review — evidence by role
+
+**Target roles:** Data Analyst · Power BI Developer · BI Analyst · Analytics Engineer
+
+| Capability | Demonstrated proof | Inspect the artifact |
+| --- | --- | --- |
+| Analytics engineering | Incremental dbt facts; staged transformations; 102 data tests + 6 unit tests | [Model architecture](https://github.com/Skpkush/grocery-retail-analytics#architecture) · [Build workflow](https://github.com/Skpkush/grocery-retail-analytics/blob/main/.github/workflows/dbt.yml) |
+| BI development | 45 grocery DAX measures; 58/58 independently reconciled values | [Power BI project](https://github.com/Skpkush/grocery-retail-analytics/tree/main/powerbi) · [Reconciliation results](https://github.com/Skpkush/grocery-retail-analytics/blob/main/reports/reconciliation.md) |
+| Data quality | 24/24 documented business checks; 4,836 unmatched-product lines quarantined rather than silently dropped | [Generated quality report](https://github.com/Skpkush/grocery-retail-analytics/blob/main/docs/data_quality.md) |
+| SQL and analytical reasoning | Prior-purchase lookback, RFM segmentation, campaign placebo checks and explicit limits on causal claims | [Generated findings](https://github.com/Skpkush/grocery-retail-analytics/blob/main/reports/findings.md) |
+| Cloud ingestion and BI debugging | Azure ADF → PostgreSQL; corrected fraud-provider scope from 440 to 506 | [Pipeline documentation](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics#azure-adf-pipeline) · [Root-cause and SQL evidence](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics/blob/v2-real-data/docs/exposure_reconciliation.md) |
+| Financial analytics | 9,706,307 usable NAV records; historical walk-forward evaluation | [Generated metrics](https://github.com/Skpkush/mf-analytics-platform/blob/main/docs/metrics.json) · [Methodology](https://github.com/Skpkush/mf-analytics-platform/blob/main/docs/analysis/moderate_risk/README.md) |
+| Governed BI automation | Read-only SQL validation and offline evaluation on synthetic orders | [Evaluation cases](https://github.com/Skpkush/bi-copilot/blob/main/evals/golden_questions.json) · [CI workflow](https://github.com/Skpkush/bi-copilot/blob/main/.github/workflows/ci.yml) |
+
+**Start here:** [Grocery build history](https://github.com/Skpkush/grocery-retail-analytics/actions/workflows/dbt.yml) → [Power BI reconciliation](https://github.com/Skpkush/grocery-retail-analytics/blob/main/reports/reconciliation.md) → [Healthcare measure correction](https://github.com/Skpkush/Healthcare-Insurance-Claims-Analytics/blob/v2-real-data/docs/exposure_reconciliation.md).
+
+### Reproduce the flagship project
+
+From the grocery repository root, using Python 3.11:
+
+```bash
+pip install -r requirements.txt -e .
+dbt deps
+dbt build --target ci
+dbt docs generate --target ci
+```
+
+The CI sample contains 5,899 transaction lines from nine households; it does not require downloading the full dataset. The full-data results above are documented separately. [Build instructions](https://github.com/Skpkush/grocery-retail-analytics#run-it-locally).
+
+These are independent portfolio projects, not claims of paid production experience. Results link to repository artifacts; credentials and in-progress skills are listed separately.
+
 
 ## Portfolio in numbers
 
